@@ -1,0 +1,93 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bandhavgarh Jungle Host</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+    header {
+      background: url('https://source.unsplash.com/1600x900/?jungle,forest') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+    header h1 { font-size: 3rem; }
+    header p { font-size: 1.5rem; margin: 10px 0; }
+    header a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #2e7d32;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+    h2 { text-align: center; margin-bottom: 20px; color: #2e7d32; }
+    .gallery img { width: 100%; max-width: 300px; margin: 10px; border-radius: 10px; }
+    .gallery { display: flex; flex-wrap: wrap; justify-content: center; }
+    footer { background: #2e7d32; color: white; text-align: center; padding: 20px; }
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.6);
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { color: #a5d6a7; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#safari">Safari</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>  <header>
+    <div>
+      <h1>Bandhavgarh Jungle Host</h1>
+      <p>Experience Nature &amp; Wildlife Like Never Before</p>
+      <a href="#contact">Book Now</a>
+    </div>
+  </header>  <section id="about">
+    <h2>About Us</h2>
+    <p>Welcome to Bandhavgarh Jungle Host – your gateway to nature and wildlife adventures. Nestled near Bandhavgarh National Park, we offer eco-friendly stays, jungle safaris, and cultural experiences.</p>
+  </section>  <section id="rooms">
+    <h2>Rooms &amp; Stay</h2>
+    <p>Stay in our comfortable cottages surrounded by lush greenery. Enjoy modern facilities with a rustic jungle vibe. Perfect for families, couples, and explorers.</p>
+  </section>  <section id="safari">
+    <h2>Safari &amp; Activities</h2>
+    <p>Embark on thrilling jungle safaris, guided nature walks, and campfire nights under the stars. Discover wildlife, local culture, and unforgettable memories.</p>
+  </section>  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://source.unsplash.com/400x300/?tiger" alt="Tiger" />
+      <img src="https://source.unsplash.com/400x300/?forest" alt="Forest" />
+      <img src="https://source.unsplash.com/400x300/?campfire" alt="Campfire" />
+      <img src="https://source.unsplash.com/400x300/?wildlife" alt="Wildlife" />
+    </div>
+  </section>  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> +91-7000086162, 7000192422 </p>
+    <p><strong>Email:</strong> info@bandhavgarhjunglehost.com</p>
+    <p><strong>Location:</strong> Bandhavgarh National Park, Madhya Pradesh, India</p>
+  </section>  <footer>
+    <p>&copy; 2025 Bandhavgarh Jungle Host. All rights reserved.</p>
+  </footer>
+</body>
+</html>
